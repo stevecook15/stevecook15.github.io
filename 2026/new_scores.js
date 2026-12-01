@@ -27,17 +27,17 @@ var fatScores = [ 156.70, 131.20, 127.75, 129.60, 156.10, 151.95, 132.45, 109.25
 // 3 - clinched first round bye
 // 4 - eliminated from playoffs
 
-var cdzPlayoffs = 0;  // CeeDeez Nutz (Harrision)
+var cdzPlayoffs = 1;  // CeeDeez Nutz (Harrision)
 var pdbPlayoffs = 0;  // Please Don't be a Burden (Ross)
 var cocPlayoffs = 0;  // Coco Browns (Andy)
 var sodPlayoffs = 0;  // Steve-on Diggs (Reek)
-var pymPlayoffs = 0;  // You Got a Purdy Mouth (Matt)
+var pymPlayoffs = 1;  // You Got a Purdy Mouth (Matt)
 
-var icePlayoffs = 0;  // Iceotopes (John)
-var porPlayoffs = 0;  // I Blame Devin / Porkchops (Noah)
-var nixPlayoffs = 0;  // Nix UR Hopes (Steve M)
-var bydPlayoffs = 0;  // Bring Out Your Dead (Daniel)
+var icePlayoffs = 1;  // Iceotopes (John)
+var porPlayoffs = 1;  // I Blame Devin / Porkchops (Noah)
 var fatPlayoffs = 0;  // Phat Bastards (Steve C)
+var bydPlayoffs = 0;  // Bring Out Your Dead (Daniel)
+var nixPlayoffs = 0;  // Nix UR Hopes (Steve M)
 
 // Weekly blah blah blah text...
 
