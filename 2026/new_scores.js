@@ -8,17 +8,17 @@
 // Create map with team and array each weeks opponent:  key fat, array ice, roll, etc...
 // Create map with team and each weeks score (name based on the same name as in the map (eg roll))
 
-var cdzScores = [  93.70, 114.20, 147.15, 111.40, 170.05, 115.50, 101.05, 114.65, 133.50, 145.45 ];  // CeeDeez Nutz (Harrision) 
-var pdbScores = [ 158.40, 137.30, 116.70, 114.95, 113.40, 105.45, 125.20, 134.05, 128.50, 131.00 ];  // Please Don't be a Burden (Ross)
-var cocScores = [ 157.30, 109.35, 144.20, 136.60, 147.85,  77.35, 123.00, 100.70, 124.55, 123.05 ];  // Coco Browns (Andy)
-var sodScores = [ 127.55,  86.90, 101.75, 100.45, 148.85, 110.10, 128.80, 149.00, 125.00, 137.55 ];  // Face Sitting SoDiggs (Reek) / Oh this is hard
-var pymScores = [ 147.55, 146.95, 147.75, 119.90, 137.45, 103.80, 147.10, 148.35, 104.30, 151.05 ];  // You got a Purdy Mouth (Matt) / Gibbs you up
+var cdzScores = [  93.70, 114.20, 147.15, 111.40, 170.05, 115.50, 101.05, 114.65, 133.50, 145.45,  87.05,  74.30 ];  // CeeDeez Nutz (Harrision) 
+var pdbScores = [ 158.40, 137.30, 116.70, 114.95, 113.40, 105.45, 125.20, 134.05, 128.50, 131.00, 132.20, 111.40 ];  // Please Don't be a Burden (Ross)
+var cocScores = [ 157.30, 109.35, 144.20, 136.60, 147.85,  77.35, 123.00, 100.70, 124.55, 123.05, 113.30,  90.20 ];  // Coco Browns (Andy)
+var sodScores = [ 127.55,  86.90, 101.75, 100.45, 148.85, 110.10, 128.80, 149.00, 125.00, 137.55,  94.20, 104.10 ];  // Face Sitting SoDiggs (Reek) / Oh this is hard
+var pymScores = [ 147.55, 146.95, 147.75, 119.90, 137.45, 103.80, 147.10, 148.35, 104.30, 151.05, 141.35, 155.35 ];  // You got a Purdy Mouth (Matt) / Gibbs you up
 
-var iceScores = [ 178.85, 118.75, 111.80, 125.25, 114.70, 137.30, 106.25, 114.65, 130.85, 159.65 ];  // Iceotopes (John) / Its even harder
-var porScores = [ 123.80, 120.50, 138.10, 148.95, 109.15,  95.65, 126.35, 148.35, 154.30, 132.20 ];  // Pork  / I blame devin (Noah)
-var nixScores = [  78.00, 111.75, 117.10,  88.70, 110.50,  83.00, 137.50,  90.80, 127.75, 159.35 ];  // Nix UR Hopes (Steve M)
-var bydScores = [  84.45, 127.45, 122.00, 181.25, 172.15, 106.50, 107.75, 134.65, 122.80,  92.75 ];  // Bring out your dead (Daniel) / Steve is my worst nightmare
-var fatScores = [ 156.70, 131.20, 127.75, 129.60, 156.10, 151.95, 132.45, 109.25, 121.75, 120.30 ];  // Phat Bastards (Steve C) / Rearraning deck chairs
+var iceScores = [ 178.85, 118.75, 111.80, 125.25, 114.70, 137.30, 106.25, 114.65, 130.85, 159.65, 158.85, 197.25 ];  // Iceotopes (John) / Its even harder, Justin
+var porScores = [ 123.80, 120.50, 138.10, 148.95, 109.15,  95.65, 126.35, 148.35, 154.30, 132.20, 155.10, 180.90 ];  // Pork  / I blame devin (Noah)
+var nixScores = [  78.00, 111.75, 117.10,  88.70, 110.50,  83.00, 137.50,  90.80, 127.75, 159.35, 120.60,  85.75 ];  // Nix UR Hopes (Steve M)
+var bydScores = [  84.45, 127.45, 122.00, 181.25, 172.15, 106.50, 107.75, 134.65, 122.80,  92.75,  88.95, 157.65 ];  // Bring out your dead (Daniel) / Steve is my worst nightmare
+var fatScores = [ 156.70, 131.20, 127.75, 129.60, 156.10, 151.95, 132.45, 109.25, 121.75, 120.30, 105.15, 179.65 ];  // Phat Bastards (Steve C) / Rearraning deck chairs
 
 
 // 0 - not in playoffs yet
@@ -96,9 +96,30 @@ var week10_txt = "With only one matchup undecided Monday night the nations eyes 
                  "three out of the four 3-6 teams won (limited by the fact two of the 3-6 teams played each other) and all the top " +
                  "teams lost, closing up the standings even further! Could be a craxy finish! <br><br>";
 
-var week11_txt = "";
+var week11_txt = "Strangely, for the second week in a row by the time MNF rolled around the only matchup still to be decided once " +
+                 "again involved the Bastards. Not that they weren't continuing to circle the drain but watching to see how far " +
+                 "into Mondays game would it take for the Nix to end the Batards hope.  Last week the Bastards lasted till the " +
+                 "fourth quarter.  This week the pain and suffering settled in early in the second quarter allowing the Fat to " +
+                 "head to bed early.   Quick Note: the bastards now have the longest winning streak of the year and tied for the " +
+                 "for longest losing streak of the year (which they'll beat next week to concoct a perfect 6 win, 6 loss streak!).<br><br>" +
+                 "As for the rest of the Yahoos, Blame Devin and Justin QB both won (over Coco and Dead respectively) to pass the " +
+                 "fat into first and second place in the Sofa Squad div.  In the Brew Crew div, the Nutz's penchant for low scoring finally " +
+                 "seems to be catching up to them, losing their seciond game in a row (to the Burdens this week) to drop out first, " +
+                 "allowing the Gibbons to move into first after they trounced the Facers.<br><br>";
 
-var week12_txt = "";
+var week12_txt = "Five scores over 150 this week and 4 undex 105. Two of the scores over 150 lost. Two of the scores under 105 won! And don't " +
+                 "you just hate it when you have your best score (by 23 pts) of the year and still lose by 18 pts because your opponent decides " +
+                 "to set the league season high (by 16 pts)? But given how the seasons been going since week 7 for the Bastards is anyone " +
+                 "surprised, as they lose (for the 6th straight week) to the Justin Case He Gets a Philly WR.<br><br>" +
+                 "Then there's the league leading Gibbsters who showed even Jonah couldn't save their opponent (apparently some " +
+                 "teams do win when they have a good score!) But it seems John can save people (except of course bastards) as they smashed the " +
+                 "hopes of the Nixxers (coming off their heady victory over the Bastards last week).<br><br>Going into MNF, the Zombies seemed " +
+                 "to be raising the dead but along came Devin (can't blame him for this) with the mighty Chubba Irving to eat the their brains. " +
+                 "The bastards feel your pain!<br><br>And finally do we really need to bring up the Coco - Nutz match, which set a new league " +
+                 "season low score? Ugh! Someone won that match despite barely scoring half of the Bastards losing total.<br><br>" +
+                 "Gosh, does it seem like the PFl editor might be a little bitter and cynical this week? Note that the Bastards are still pretty " +
+                 "much a lock to make the playoffs even if they extend that losing streak to 8 games (which seems likely since they're playing "  +
+                 "the two best teams the next two last weeks)! So, Hah!<br><br>";
 
 var week13_txt = "";
 

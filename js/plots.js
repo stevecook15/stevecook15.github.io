@@ -7,8 +7,8 @@ class Plots
 {
    // Reads scores from scores.js
    PLOT_MIN_VALUE = 60.0;
-   PLOT_MAX_VALUE = 180.0;
-   PLOT_NUM_TICS = 12;
+   PLOT_MAX_VALUE = 200.0;
+   PLOT_NUM_TICS = 14;
 
    constructor()
    {
@@ -865,8 +865,8 @@ class Plots
       chart.setPlotType(chart.YONLY_PLOT);
 
       //chart.setAutoScale(true);
-      chart.setNumTics(9);  //this.PLOT_NUM_TICS);
-      chart.setYMax(170);  //this.PLOT_MAX_VALUE);
+      chart.setNumTics(10);  //this.PLOT_NUM_TICS);
+      chart.setYMax(180);  //this.PLOT_MAX_VALUE);
       chart.setYMin(80);  //this.PLOT_MIN_VALUE);
 
       chart.setXTitle(xaxisTitle);
