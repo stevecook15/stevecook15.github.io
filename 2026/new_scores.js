@@ -8,17 +8,17 @@
 // Create map with team and array each weeks opponent:  key fat, array ice, roll, etc...
 // Create map with team and each weeks score (name based on the same name as in the map (eg roll))
 
-var cdzScores = [  93.70, 114.20, 147.15, 111.40, 170.05, 115.50, 101.05, 114.65, 133.50, 145.45,  87.05,  74.30 ];  // CeeDeez Nutz (Harrision) 
-var pdbScores = [ 158.40, 137.30, 116.70, 114.95, 113.40, 105.45, 125.20, 134.05, 128.50, 131.00, 132.20, 111.40 ];  // Please Don't be a Burden (Ross)
-var cocScores = [ 157.30, 109.35, 144.20, 136.60, 147.85,  77.35, 123.00, 100.70, 124.55, 123.05, 113.30,  90.20 ];  // Coco Browns (Andy)
-var sodScores = [ 127.55,  86.90, 101.75, 100.45, 148.85, 110.10, 128.80, 149.00, 125.00, 137.55,  94.20, 104.10 ];  // Face Sitting SoDiggs (Reek) / Oh this is hard
-var pymScores = [ 147.55, 146.95, 147.75, 119.90, 137.45, 103.80, 147.10, 148.35, 104.30, 151.05, 141.35, 155.35 ];  // You got a Purdy Mouth (Matt) / Gibbs you up
+var cdzScores = [  93.70, 114.20, 147.15, 111.40, 170.05, 115.50, 101.05, 114.65, 133.50, 145.45,  87.05,  74.30, 105.20 ];  // CeeDeez Nutz (Harrision) 
+var pdbScores = [ 158.40, 137.30, 116.70, 114.95, 113.40, 105.45, 125.20, 134.05, 128.50, 131.00, 132.20, 111.40, 105.05 ];  // Please Don't be a Burden (Ross) Jonah
+var cocScores = [ 157.30, 109.35, 144.20, 136.60, 147.85,  77.35, 123.00, 100.70, 124.55, 123.05, 113.30,  90.20, 112.30 ];  // Coco Browns (Andy)
+var sodScores = [ 127.55,  86.90, 101.75, 100.45, 148.85, 110.10, 128.80, 149.00, 125.00, 137.55,  94.20, 104.10, 119.50 ];  // Face Sitting SoDiggs (Reek) / Oh this is hard
+var pymScores = [ 147.55, 146.95, 147.75, 119.90, 137.45, 103.80, 147.10, 148.35, 104.30, 151.05, 141.35, 155.35, 136.30 ];  // You got a Purdy Mouth (Matt) / Gibbs you up
 
-var iceScores = [ 178.85, 118.75, 111.80, 125.25, 114.70, 137.30, 106.25, 114.65, 130.85, 159.65, 158.85, 197.25 ];  // Iceotopes (John) / Its even harder, Justin
-var porScores = [ 123.80, 120.50, 138.10, 148.95, 109.15,  95.65, 126.35, 148.35, 154.30, 132.20, 155.10, 180.90 ];  // Pork  / I blame devin (Noah)
-var nixScores = [  78.00, 111.75, 117.10,  88.70, 110.50,  83.00, 137.50,  90.80, 127.75, 159.35, 120.60,  85.75 ];  // Nix UR Hopes (Steve M)
-var bydScores = [  84.45, 127.45, 122.00, 181.25, 172.15, 106.50, 107.75, 134.65, 122.80,  92.75,  88.95, 157.65 ];  // Bring out your dead (Daniel) / Steve is my worst nightmare
-var fatScores = [ 156.70, 131.20, 127.75, 129.60, 156.10, 151.95, 132.45, 109.25, 121.75, 120.30, 105.15, 179.65 ];  // Phat Bastards (Steve C) / Rearraning deck chairs
+var iceScores = [ 178.85, 118.75, 111.80, 125.25, 114.70, 137.30, 106.25, 114.65, 130.85, 159.65, 158.85, 197.25, 111.15 ];  // Iceotopes (John) / Its even harder, Justin
+var porScores = [ 123.80, 120.50, 138.10, 148.95, 109.15,  95.65, 126.35, 148.35, 154.30, 132.20, 155.10, 180.90,  93.55 ];  // Pork  / I blame devin (Noah)
+var nixScores = [  78.00, 111.75, 117.10,  88.70, 110.50,  83.00, 137.50,  90.80, 127.75, 159.35, 120.60,  85.75, 112.70 ];  // Nix UR Hopes (Steve M)
+var bydScores = [  84.45, 127.45, 122.00, 181.25, 172.15, 106.50, 107.75, 134.65, 122.80,  92.75,  88.95, 157.65, 114.95 ];  // Bring out your dead (Daniel) / Steve is my worst nightmare
+var fatScores = [ 156.70, 131.20, 127.75, 129.60, 156.10, 151.95, 132.45, 109.25, 121.75, 120.30, 105.15, 179.65, 108.90 ];  // Phat Bastards (Steve C) / Rearraning deck chairs
 
 
 // 0 - not in playoffs yet
@@ -28,14 +28,14 @@ var fatScores = [ 156.70, 131.20, 127.75, 129.60, 156.10, 151.95, 132.45, 109.25
 // 4 - eliminated from playoffs
 
 var cdzPlayoffs = 1;  // CeeDeez Nutz (Harrision)
-var pdbPlayoffs = 0;  // Please Don't be a Burden (Ross)
+var pdbPlayoffs = 4;  // Please Don't be a Burden (Ross)
 var cocPlayoffs = 0;  // Coco Browns (Andy)
 var sodPlayoffs = 0;  // Steve-on Diggs (Reek)
-var pymPlayoffs = 1;  // You Got a Purdy Mouth (Matt)
+var pymPlayoffs = 2;  // You Got a Purdy Mouth (Matt)
 
 var icePlayoffs = 1;  // Iceotopes (John)
 var porPlayoffs = 1;  // I Blame Devin / Porkchops (Noah)
-var fatPlayoffs = 0;  // Phat Bastards (Steve C)
+var fatPlayoffs = 1;  // Phat Bastards (Steve C)
 var bydPlayoffs = 0;  // Bring Out Your Dead (Daniel)
 var nixPlayoffs = 0;  // Nix UR Hopes (Steve M)
 
@@ -121,7 +121,27 @@ var week12_txt = "Five scores over 150 this week and 4 undex 105. Two of the sco
                  "much a lock to make the playoffs even if they extend that losing streak to 8 games (which seems likely since they're playing "  +
                  "the two best teams the next two last weeks)! So, Hah!<br><br>";
 
-var week13_txt = "";
+var week13_txt = "At last, the long dark night was over. For six weeks the sun and stars seemed lost and gone, maybe " +
+                 "never to return. The souls of many a seeker withered under the omnipresent gloom and despair, a " +
+                 "gray that had pressed down on the league for longer than anyone sober could remember. The old ones had " +
+                 "a word for the dark sky, the Curse, and for the long season it had been a thing you just lived beneath, like weather,  " +
+                 "like grief. But at first slowly and surely, but in the end very quickly, the shadows fell, the light of " +
+                 "the sun rose to shine on a victory over the opressive forces embattling the Bastard tribe. " +
+                 "But alas, though beyond welcome, could it only be a false morning? (Editors note: this is called  " +
+                 "foreshadowing) There are gibbonous clouds on the horizon and no lambs to sacrifice to help ward " +
+                 "off the return of the night.<br><br>Meanwhile back in fantasy land:<br><br>" +
+                 "It's a strange mixed up PFL world we live in. Last week the Fat lost despite posting their highest score of the year after " +
+                 "their opponent scores the league high for the year.  This week the Fat post their 2nd lowest score of the year but somehow " +
+                 "emerge victorious (breaking a six week losing streak) after this weeks opponent will be blaming Devin after they posted their " +
+                 "lowest score of the year. Go figure. Bad karma maybe? And then there's the Davontas, who apparently got their hopes up too " +
+                 "early only to get nixxed, scoring 86 points less than last week. Ain't timimg a bitch says the Fat!<br><br>" +
+                 "In what was probably the lowest scoring week of the year only one " +
+                 "team broke 120 points - and that would be our league leading Gibbsters never gibbing up and crushing the Nutz by the largest " +
+                 "margin of the week, locking up their division. Sadly no one could save Jonah as the dead rose up and feasted on their carcus, " +
+                 "making Jonah the first team to be eliminated. And while Jonah can't save  anybody, apparently John can (what powerful voodoo " +
+                 "be this?) browning their coco to win their 2nd in a row to firmly move into the playoff picture.<br><br>So, with one week " +
+                 "left to go we've got the Brew Crew division wrapped up, three teams still fighting for the Sofa Squad division crowd, five " +
+                 "teams playoff bound, one team eliminated and 4 teams fighting for the 3 remaining playoff spots. A busy last week!<br><br>";
 
 var week14_txt = "";
 
