@@ -79,14 +79,14 @@ class PflTeam {
 let cdzTeam = new PflTeam("CeeDeez Nutz", "Harrison", "cdz", 1, cdzOpps);               cdzTeam.setScores(cdzScores); cdzTeam.setPlayoffs(cdzPlayoffs);
 let pdbTeam = new PflTeam("Jonah save me..", "Ross", "pdb", 1, pdbOpps);       pdbTeam.setScores(pdbScores); pdbTeam.setPlayoffs(pdbPlayoffs);
 let cocTeam = new PflTeam("Coco Browns", "Andy", "coc", 1, cocOpps);                    cocTeam.setScores(cocScores); cocTeam.setPlayoffs(cocPlayoffs);
-let sodTeam = new PflTeam("John save me?", "Reek", "sod", 1, sodOpps);                sodTeam.setScores(sodScores); sodTeam.setPlayoffs(sodPlayoffs);
+let sodTeam = new PflTeam("Expect the unexpected", "Reek", "sod", 1, sodOpps);                sodTeam.setScores(sodScores); sodTeam.setPlayoffs(sodPlayoffs);
 let pymTeam = new PflTeam("Never gonna Gibbs you up", "Matt", "pym", 1, pymOpps);       pymTeam.setScores(pymScores); pymTeam.setPlayoffs(pymPlayoffs);
 
-let iceTeam = new PflTeam("Can DaVontas Ass Be Saved?", "John", "ice", 2, iceOpps);      iceTeam.setScores(iceScores); iceTeam.setPlayoffs(icePlayoffs);
+let iceTeam = new PflTeam("Noah Takes the Division", "John", "ice", 2, iceOpps);      iceTeam.setScores(iceScores); iceTeam.setPlayoffs(icePlayoffs);
 let porTeam = new PflTeam("I Blame Devin For This", "Noah", "por", 2, porOpps);         porTeam.setScores(porScores); porTeam.setPlayoffs(porPlayoffs);
 let nixTeam = new PflTeam("Nix UR Hopes", "Steve M", "nix", 2, nixOpps);                nixTeam.setScores(nixScores); nixTeam.setPlayoffs(nixPlayoffs);
 let bydTeam = new PflTeam("Bring Out Your Dead", "Daniel", "byd", 2, bydOpps);          bydTeam.setScores(bydScores); bydTeam.setPlayoffs(bydPlayoffs);
-let fatTeam = new PflTeam("A False Ray of Hope", "Steve C", "fat", 2, fatOpps);         fatTeam.setScores(fatScores); fatTeam.setPlayoffs(fatPlayoffs);
+let fatTeam = new PflTeam("Nobody's Nightmare", "Steve C", "fat", 2, fatOpps);         fatTeam.setScores(fatScores); fatTeam.setPlayoffs(fatPlayoffs);
 
 var pflTeams =  [
    cdzTeam,
